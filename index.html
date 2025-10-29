@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GETAJU - Gestión de Tareas Universitarias</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🧠 GETAJU - Gestión de Tareas Universitarias</h1>
+
+  <!-- Formulario principal -->
+  <div class="formulario">
+    <label for="titulo">Título:</label>
+    <input type="text" id="titulo" placeholder="Nombre de la tarea">
+
+    <label for="estado">Estado:</label>
+    <select id="estado">
+      <option>Pendiente</option>
+      <option>En progreso</option>
+      <option>Completada</option>
+    </select>
+
+    <label for="prioridad">Prioridad:</label>
+    <select id="prioridad">
+      <option>Alta</option>
+      <option>Media</option>
+      <option>Baja</option>
+    </select>
+
+    <label for="fecha">Fecha de entrega:</label>
+    <input type="date" id="fecha">
+
+    <button id="btnAgregar">Agregar tarea</button>
+    <button id="btnListar">Listar tareas</button>
+  </div>
+
+  <!-- Lista de tareas -->
+  <div class="resultado">
+    <h2>📋 Lista de tareas</h2>
+    <pre id="listaTareas">No hay tareas registradas</pre>
+  </div>
+
+  <!-- Recordatorios -->
+  <div class="recordatorios">
+    <h2>🔔 Recordatorios</h2>
+    <ul id="listaRecordatorios">
+      <li>No hay recordatorios por el momento.</li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
